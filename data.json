@@ -1,6 +1,6 @@
 {
-    "lastUpdate": "2026-12-11 01:12:46 UTC",
-    "currentPrice": 1.0774,
+    "lastUpdate": "2026-12-12 01:14:19 UTC",
+    "currentPrice": 1.0762,
     "dates": [
         "2026-08-10",
         "2026-08-11",
@@ -183,16 +183,16 @@
         1.0871455669403076,
         1.0866022109985352,
         1.0892059803009033,
-        1.0773539543151855
+        1.0761945247650146
     ],
-    "upperBand": 1.1054,
-    "lowerBand": 1.0776,
-    "sma": 1.0915,
+    "upperBand": 1.1056,
+    "lowerBand": 1.0773,
+    "sma": 1.0914,
     "sma50": 1.1082,
-    "rsi": 30.0,
+    "rsi": 29.3,
     "signal": "BUY (LONG)",
-    "stopLoss": 1.069,
-    "takeProfit": 1.0899,
+    "stopLoss": 1.0677,
+    "takeProfit": 1.0889,
     "backtest": {
         "initialCapital": 10000.0,
         "finalCapital": 9263.93,
