@@ -1,6 +1,6 @@
 {
-    "lastUpdate": "2026-12-16 03:30:59 UTC",
-    "currentPrice": 1.0746,
+    "lastUpdate": "2026-12-16 18:41:36 UTC",
+    "currentPrice": 1.0669,
     "dates": [
         "2026-08-13",
         "2026-08-14",
@@ -183,33 +183,25 @@
         1.0761945247650146,
         1.0784927606582642,
         1.0743216276168823,
-        1.0745755434036255
+        1.066894292831421
     ],
-    "upperBand": 1.1033,
-    "lowerBand": 1.0721,
-    "sma": 1.0877,
-    "sma50": 1.1053,
-    "rsi": 25.0,
+    "upperBand": 1.1045,
+    "lowerBand": 1.0702,
+    "sma": 1.0873,
+    "sma50": 1.1051,
+    "rsi": 21.0,
     "signal": "BUY (LONG)",
-    "stopLoss": 1.0652,
-    "takeProfit": 1.0886,
+    "stopLoss": 1.0566,
+    "takeProfit": 1.0823,
     "backtest": {
         "initialCapital": 10000.0,
-        "finalCapital": 9263.93,
-        "totalReturn": -7.36,
-        "winRate": 21.1,
-        "maxDrawdown": 8.47,
-        "profitFactor": 0.51,
-        "totalTrades": 19,
+        "finalCapital": 9111.3,
+        "totalReturn": -8.89,
+        "winRate": 20.0,
+        "maxDrawdown": 9.98,
+        "profitFactor": 0.46,
+        "totalTrades": 20,
         "trades": [
-            {
-                "entry": "2026-06-25",
-                "exit": "2026-07-31",
-                "type": "BUY",
-                "entryPrice": 1.1354,
-                "exitPrice": 1.1524,
-                "profit": 169.31
-            },
             {
                 "entry": "2026-08-03",
                 "exit": "2026-08-20",
@@ -281,6 +273,14 @@
                 "entryPrice": 1.0962,
                 "exitPrice": 1.0813,
                 "profit": -149.12
+            },
+            {
+                "entry": "2026-12-07",
+                "exit": "2026-12-16",
+                "type": "BUY",
+                "entryPrice": 1.0822,
+                "exitPrice": 1.0669,
+                "profit": -152.63
             }
         ]
     }
