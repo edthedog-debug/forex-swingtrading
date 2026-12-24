@@ -1,8 +1,7 @@
 {
-    "lastUpdate": "2026-12-23 15:34:48 UTC",
-    "currentPrice": 1.0671,
+    "lastUpdate": "2026-12-24 15:29:00 UTC",
+    "currentPrice": 1.0712,
     "dates": [
-        "2026-08-20",
         "2026-08-21",
         "2026-08-24",
         "2026-08-25",
@@ -91,10 +90,10 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
     ],
     "prices": [
-        1.1673787832260132,
         1.1687841415405273,
         1.1681560277938843,
         1.1668338775634766,
@@ -183,24 +182,25 @@
         1.0730650424957275,
         1.068056583404541,
         1.0706638097763062,
-        1.067121982574463
+        1.070297122001648,
+        1.071237325668335
     ],
-    "upperBand": 1.0997,
-    "lowerBand": 1.0626,
-    "sma": 1.0812,
-    "sma50": 1.1003,
-    "rsi": 35.4,
+    "upperBand": 1.0971,
+    "lowerBand": 1.063,
+    "sma": 1.08,
+    "sma50": 1.0994,
+    "rsi": 40.6,
     "signal": "BUY (LONG)",
-    "stopLoss": 1.056,
-    "takeProfit": 1.0838,
+    "stopLoss": 1.061,
+    "takeProfit": 1.0866,
     "backtest": {
         "initialCapital": 10000.0,
-        "finalCapital": 9152.83,
-        "totalReturn": -8.47,
-        "winRate": 21.1,
-        "maxDrawdown": 9.91,
-        "profitFactor": 0.47,
-        "totalTrades": 19,
+        "finalCapital": 9274.36,
+        "totalReturn": -7.26,
+        "winRate": 22.2,
+        "maxDrawdown": 9.79,
+        "profitFactor": 0.51,
+        "totalTrades": 18,
         "trades": [
             {
                 "entry": "2026-08-03",
